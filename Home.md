@@ -22,7 +22,7 @@ In the **presets** folder you can modify the stats of the mobs. All of the stats
 ## Adding your own Bosses
 Super Bosses provides a **Monsters** entity tag that by default will contain all mobs classified as Monsters in the games code. It will also be modified by the whitelist and blacklist in the Super Bosses config file. Using this tag you can really easily add your own bosses. 
 
-I would recommend starting by copying of the Super Bosses presets and going to the [MPR wiki](https://github.com/Insane96/MobsPropertiesRandomness/wiki) for all the ways to customize your boss. I've personally made bosses that breathe fire and I have an idea for a boss that plays a vine boom sound every time it hits you. The possibilities here are honestly insane.
+I would recommend starting by copying one of the Super Bosses presets and going to the [MPR wiki](https://github.com/Insane96/MobsPropertiesRandomness/wiki) for all the ways to customize your boss. I've personally made bosses that breathe fire and I have an idea for a boss that plays a vine boom sound every time it hits you. The possibilities here are honestly insane.
 
 If you would also like to modify their loot drops you can reference the LootJS script that's automatically generated in your minecraft instance at _**\kubejs\server_scripts\superbosses\superbosses_loot.js**_ (Do not modify this file directly! It gets reset every time you load your game!) or you can use MPR to add an additional loot table to your the mob, which would likely be more applicable for specialty types of bosses.
 
