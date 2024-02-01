@@ -7,11 +7,11 @@ To get started you need to know that Super Bosses is built off of [Mobs Properti
 ## Modifying the Bosses
 In the Super Bosses datapack you will find a **presets** folder and a **mobs** folder.
 
-In the **mobs** folder you can modify the chance for a mob to spawn as a boss.
+In the **mobs** folder you can modify the chance that a mob gets turned into a boss, with each type of boss having its own file defining its own chance.
 
-In the **presets** folder you can modify the stats of the mobs. All of the stats are plainly visible and it's as easy as changing the numbers to your liking.
+In the **presets** folder you can modify the stats of the different kinds of bosses. All of the stats are plainly visible and it's as easy as changing the numbers to your liking.
 
-(Remember you can always get the data straight from a mod by opening it like a .zip file and extracting the data folder!)
+Here are datapacks containing the default values (But remember you can always get the data straight from any mod by opening it like a .zip file and extracting the data folder!)
 
 **Default datapacks:**
 
