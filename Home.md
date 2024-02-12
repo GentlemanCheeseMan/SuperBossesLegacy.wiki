@@ -15,9 +15,9 @@ Here are datapacks containing the default values (But remember you can always ge
 
 **Default datapacks:**
 
-[super-bosses-datapack-1.18.zip](https://github.com/EMyGuy/SuperBosses/files/14144706/super-bosses-datapack-1.18.zip)
+[super-bosses-datapack-1.18.zip](https://github.com/EMyGuy/SuperBosses/files/14234917/super-bosses-datapack-1.18.zip)
 
-[super-bosses-datapack-1.19-1.20.zip](https://github.com/EMyGuy/SuperBosses/files/14144707/super-bosses-datapack-1.19-1.20.zip)
+[super-bosses-datapack-1.19-1.20.zip](https://github.com/EMyGuy/SuperBosses/files/14234922/super-bosses-datapack-1.19-1.20.zip)
 
 ## Adding your own Bosses
 Super Bosses provides a **Monsters** entity tag that by default will contain all mobs classified as Monsters in the games code. It will also be modified by the whitelist and blacklist in the Super Bosses config file. Using this tag you can really easily add your own bosses. 
